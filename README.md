@@ -32,6 +32,9 @@ Basically a TensorBoard v2.0.
 
 ```bash
 pip install weightslab
+# or with uv
+uv add weightslab        # in a uv project
+uv pip install weightslab  # in any virtual env
 ```
 
 ▶ [Video demo](https://www.youtube.com/watch?v=LY0PTN-z64Y) · 📖 [Docs](https://grayboxtech.github.io/weightslab/latest/quickstart.html) · 📦 [PyPI](https://pypi.org/project/weightslab/) · 📝 [Article: fixing point cloud training data while the model trains](https://x.com/GraybxTech/status/2127828330942431544)
